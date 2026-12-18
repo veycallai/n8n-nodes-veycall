@@ -6,7 +6,10 @@ Your [VeyCall](https://veycall.com) AI agent in n8n. It answers your customers o
 
 ## Installation
 
-In n8n: **Settings > Community nodes > Install**, then enter `n8n-nodes-veycall`. See the [n8n guide to community nodes](https://docs.n8n.io/integrations/community-nodes/installation/).
+The VeyCall node is verified by n8n.
+
+- **n8n Cloud:** in a workflow, open the nodes panel, search for **VeyCall** and add it.
+- **Self-hosted n8n:** **Settings > Community nodes > Install**, then enter `n8n-nodes-veycall`. See the [n8n guide to community nodes](https://docs.n8n.io/integrations/community-nodes/installation/).
 
 ## Credentials
 
